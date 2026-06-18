@@ -1,4 +1,7 @@
 .DS_Store
+.env
+*.p8
+scripts/create_app_store_setup.py
 DerivedData/
 build/
 *.xcuserstate
