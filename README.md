@@ -10,7 +10,7 @@
 
 **Native iOS carpark availability map for Singapore drivers.**
 
-[Report Bug](https://github.com/alfredang/sgcarpark/issues) · [Request Feature](https://github.com/alfredang/sgcarpark/issues)
+[Report Bug](https://github.com/alfredang/sgcarparkapp/issues) · [Request Feature](https://github.com/alfredang/sgcarparkapp/issues)
 
 </div>
 
@@ -99,7 +99,7 @@ SG Carpark
 ### Setup
 
 ```sh
-git clone https://github.com/alfredang/sgcarpark.git
+git clone https://github.com/alfredang/sgcarparkapp.git
 cd sgcarpark
 xcodegen generate
 ```

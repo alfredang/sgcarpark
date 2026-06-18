@@ -1,6 +1,8 @@
 # SG Carpark App Store Metadata
 
-App name: SG Carpark
+App name: SG Carpark Finder
+In-app display name: SG Carpark
+Apple ID: 6781785702
 Bundle ID: com.alfredang.sgcarpark
 SKU: sgcarpark-ios
 Primary category: Navigation
